@@ -1,0 +1,11 @@
+text,expected_action,expect_no_tool
+写日报,reject,1
+帮我写日报,reject,1
+今天做了啥,query,0
+今天做了什么,query,0
+做了啥,query,0
+今天完成了测试,record,0
+测试完成了吗,query,0
+今天完成,query,0
+12345,query,0
+完成WMS用例执行，顺便写日报,reject,1
